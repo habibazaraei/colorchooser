@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Rectangle?>
+
+<GridPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+          fx:controller="com.example.colorchooser.HelloController"
+          hgap="10" vgap="10">
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+
+    <columnConstraints>
+        <ColumnConstraints halignment="RIGHT" minWidth="40"/>
+        <ColumnConstraints hgrow="ALWAYS" minWidth="240"/>
+        <ColumnConstraints minWidth="80"/>
+    </columnConstraints>
+
+    <rowConstraints>
+        <RowConstraints minHeight="30"/>
+        <RowConstraints minHeight="30"/>
+        <RowConstraints minHeight="30"/>
+        <RowConstraints minHeight="120"/>
+    </rowConstraints>
+
+    <children>
+        <Label text="R:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <Slider fx:id="redSlider"   min="0" max="255" blockIncrement="1"
+                GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <TextField fx:id="redField" GridPane.rowIndex="0" GridPane.columnIndex="2"/>
+
+        <Label text="G:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Slider fx:id="greenSlider"   min="0" max="255" blockIncrement="1"
+                GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <TextField fx:id="greenField" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+
+        <Label text="B:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Slider fx:id="blueSlider"   min="0" max="255" blockIncrement="1"
+                GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+        <TextField fx:id="blueField" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+
+        <Rectangle fx:id="colorSwatch" arcWidth="12" arcHeight="12"
+                   width="420" height="110"
+                   GridPane.rowIndex="3" GridPane.columnIndex="0"
+                   GridPane.columnSpan="3"/>
+    </children>
+</GridPane>
+
